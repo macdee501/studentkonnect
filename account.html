@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Profile</title>
+</head>
+<body>
+
+  <h1>My Account</h1>
+
+  <!-- Clerk renders the user profile here -->
+  <div id="app"></div>
+
+ 
+
+  <!-- Clerk UI CDN -->
+  <script
+    defer
+    crossorigin="anonymous"
+    src="https:///humorous-insect-3604.clerk.accounts.dev/npm/@clerk/ui@1/dist/ui.browser.js">
+  </script>
+
+  <!-- Clerk JavaScript CDN -->
+  <script
+    defer
+    crossorigin="anonymous"
+    data-clerk-publishable-key="pk_test_aHVtb3JvdXMtaW5zZWN0LTM2MDQuY2xlcmsuYWNjb3VudHMuZGV2JA"
+    src="https://humorous-insect-3604.clerk.accounts.dev/npm/@clerk/clerk-js@6/dist/clerk.browser.js">
+  </script>
+
+  <script src="profile.js" defer></script>
+
+</body>
+</html>
