@@ -2,35 +2,119 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My Profile</title>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>My Account | Student Konnect</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- Shared Navbar -->
+    <script src="componenta/js/navbar.js" defer></script>
+
+    <!-- Clerk UI CDN -->
+    <script
+        defer
+        crossorigin="anonymous"
+        src="https://humorous-insect-3604.clerk.accounts.dev/npm/@clerk/ui@1/dist/ui.browser.js">
+    </script>
+
+    <!-- Clerk JavaScript CDN -->
+    <script
+        defer
+        crossorigin="anonymous"
+        data-clerk-publishable-key="pk_test_aHVtb3JvdXMtaW5zZWN0LTM2MDQuY2xlcmsuYWNjb3VudHMuZGV2JA"
+        src="https://humorous-insect-3604.clerk.accounts.dev/npm/@clerk/clerk-js@6/dist/clerk.browser.js">
+    </script>
+
+    <!-- Profile Logic -->
+    <script src="profile.js" defer></script>
 </head>
-<body>
 
-  <h1>My Account</h1>
+<body class="bg-slate-100 min-h-screen">
 
-  <!-- Clerk renders the user profile here -->
-  <div id="app"></div>
+    <!-- Shared Navbar -->
+    <div id="navbar"></div>
 
- 
+    <main class="max-w-6xl mx-auto px-6 py-12">
 
-  <!-- Clerk UI CDN -->
-  <script
-    defer
-    crossorigin="anonymous"
-    src="https:///humorous-insect-3604.clerk.accounts.dev/npm/@clerk/ui@1/dist/ui.browser.js">
-  </script>
+        <!-- Page Heading -->
+        <div class="mb-8">
+            <h1 class="text-3xl font-bold text-slate-900">
+                My Account
+            </h1>
 
-  <!-- Clerk JavaScript CDN -->
-  <script
-    defer
-    crossorigin="anonymous"
-    data-clerk-publishable-key="pk_test_aHVtb3JvdXMtaW5zZWN0LTM2MDQuY2xlcmsuYWNjb3VudHMuZGV2JA"
-    src="https://humorous-insect-3604.clerk.accounts.dev/npm/@clerk/clerk-js@6/dist/clerk.browser.js">
-  </script>
+            <p class="text-slate-500 mt-2">
+                View and manage your Student Konnect account.
+            </p>
+        </div>
 
-  <script src="profile.js" defer></script>
+        <!-- Loading Message -->
+        <div id="loading"
+             class="bg-white rounded-xl shadow-sm p-8 text-center">
+            <p class="text-slate-500">
+                Loading your account...
+            </p>
+        </div>
+
+        <!-- Logged-in User Information -->
+        <div id="account-info"
+             class="hidden bg-white rounded-xl shadow-sm p-6 mb-8">
+
+            <!-- User Details -->
+            <div class="flex items-center gap-5">
+
+                <img id="profile-image"
+                     src=""
+                     alt="Profile picture"
+                     class="w-20 h-20 rounded-full object-cover">
+
+                <div>
+                    <h2 id="profile-name"
+                        class="text-2xl font-bold text-slate-900">
+                    </h2>
+
+                    <p id="profile-email"
+                       class="text-slate-500 mt-1">
+                    </p>
+                </div>
+            </div>
+
+            <!-- Logout Section -->
+            <div class="mt-6 pt-5 border-t border-slate-200
+                        flex justify-end">
+
+                <button
+                    id="logoutBtn"
+                    type="button"
+                    class="bg-red-600 hover:bg-red-700
+                           text-white px-6 py-3 rounded-lg
+                           font-semibold transition
+                           cursor-pointer
+                           disabled:opacity-50
+                           disabled:cursor-not-allowed">
+
+                    Log Out
+
+                </button>
+            </div>
+
+        </div>
+
+        <!-- Clerk Profile Component -->
+        <div id="user-profile" class="hidden"></div>
+
+        <!-- Sign In Component -->
+        <div id="sign-in" class="hidden"></div>
+
+        <!-- Error Message -->
+        <p id="account-error"
+           class="hidden text-red-600 mt-4"
+           role="alert"></p>
+
+    </main>
 
 </body>
 </html>
