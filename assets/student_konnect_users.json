@@ -1,0 +1,52 @@
+{
+  "dataset": "Student Konnect sample users",
+  "version": "1.0",
+  "note": "Fictional development/test data only. Never use these role values alone to grant real permissions; validate roles server-side. Clerk manages authentication separately.",
+  "users": [
+    {
+      "id": "usr_001", "clerkUserId": null, "role": "student", "firstName": "Thabo", "lastName": "Mokoena", "email": "thabo.mokoena@example.com", "accountStatus": "active", "faculty": "Science and Technology", "department": "Information Technology", "studentNumber": "DEMO-STU-1001", "yearOfStudy": 2, "courseCodes": ["ICT101", "DBS201"], "studyGroupIds": ["grp_001"], "bio": "Interested in programming and study groups."
+    },
+    {
+      "id": "usr_002", "clerkUserId": null, "role": "student", "firstName": "Nomsa", "lastName": "Dlamini", "email": "nomsa.dlamini@example.com", "accountStatus": "active", "faculty": "Science and Technology", "department": "Information Technology", "studentNumber": "DEMO-STU-1002", "yearOfStudy": 1, "courseCodes": ["ICT101", "MAT101"], "studyGroupIds": ["grp_001"], "bio": "Enjoys collaborating on assignments."
+    },
+    {
+      "id": "usr_003", "clerkUserId": null, "role": "student", "firstName": "Lerato", "lastName": "Molefe", "email": "lerato.molefe@example.com", "accountStatus": "active", "faculty": "Commerce", "department": "Accounting", "studentNumber": "DEMO-STU-1003", "yearOfStudy": 3, "courseCodes": ["ACC301", "ECO201"], "studyGroupIds": ["grp_002"], "bio": "Shares revision tips with classmates."
+    },
+    {
+      "id": "usr_004", "clerkUserId": null, "role": "student", "firstName": "Sipho", "lastName": "Nkosi", "email": "sipho.nkosi@example.com", "accountStatus": "active", "faculty": "Science and Technology", "department": "Computer Science", "studentNumber": "DEMO-STU-1004", "yearOfStudy": 2, "courseCodes": ["DBS201", "NET201"], "studyGroupIds": ["grp_001"], "bio": "Learning networking fundamentals."
+    },
+    {
+      "id": "usr_005", "clerkUserId": null, "role": "student", "firstName": "Anele", "lastName": "Jacobs", "email": "anele.jacobs@example.com", "accountStatus": "pending_verification", "faculty": "Education", "department": "Education Studies", "studentNumber": "DEMO-STU-1005", "yearOfStudy": 1, "courseCodes": ["EDU101"], "studyGroupIds": [], "bio": "New to Student Konnect."
+    },
+    {
+      "id": "usr_006", "clerkUserId": null, "role": "lecturer", "firstName": "Naledi", "lastName": "Peters", "email": "naledi.peters@example.com", "accountStatus": "active", "staffNumber": "DEMO-LEC-2001", "department": "Information Technology", "courseCodes": ["ICT101", "DBS201"], "canPostNotices": true, "canUploadResources": true, "canAnswerQuestions": true, "bio": "Lecturer for introductory programming and databases."
+    },
+    {
+      "id": "usr_007", "clerkUserId": null, "role": "lecturer", "firstName": "Kabelo", "lastName": "Radebe", "email": "kabelo.radebe@example.com", "accountStatus": "active", "staffNumber": "DEMO-LEC-2002", "department": "Accounting", "courseCodes": ["ACC301"], "canPostNotices": true, "canUploadResources": true, "canAnswerQuestions": true, "bio": "Supports accounting students with course material."
+    },
+    {
+      "id": "usr_008", "clerkUserId": null, "role": "lecturer", "firstName": "Mpho", "lastName": "Naidoo", "email": "mpho.naidoo@example.com", "accountStatus": "active", "staffNumber": "DEMO-LEC-2003", "department": "Education Studies", "courseCodes": ["EDU101"], "canPostNotices": true, "canUploadResources": true, "canAnswerQuestions": true, "bio": "Shares lecture notes and announcements."
+    },
+    {
+      "id": "usr_009", "clerkUserId": null, "role": "tutor", "firstName": "Zanele", "lastName": "Mabena", "email": "zanele.mabena@example.com", "accountStatus": "active", "tutorNumber": "DEMO-TUT-3001", "department": "Information Technology", "assignedCourseCodes": ["ICT101"], "canUploadResources": true, "canAnswerQuestions": true, "bio": "Assists first-year IT students."
+    },
+    {
+      "id": "usr_010", "clerkUserId": null, "role": "tutor", "firstName": "Bongani", "lastName": "Khumalo", "email": "bongani.khumalo@example.com", "accountStatus": "active", "tutorNumber": "DEMO-TUT-3002", "department": "Computer Science", "assignedCourseCodes": ["DBS201", "NET201"], "canUploadResources": true, "canAnswerQuestions": true, "bio": "Runs tutorials on databases and networking."
+    },
+    {
+      "id": "usr_011", "clerkUserId": null, "role": "tutor", "firstName": "Refilwe", "lastName": "Botha", "email": "refilwe.botha@example.com", "accountStatus": "active", "tutorNumber": "DEMO-TUT-3003", "department": "Accounting", "assignedCourseCodes": ["ACC301"], "canUploadResources": true, "canAnswerQuestions": true, "bio": "Helps students prepare for assessments."
+    },
+    {
+      "id": "usr_012", "clerkUserId": null, "role": "moderator", "firstName": "Karabo", "lastName": "Maseko", "email": "karabo.maseko@example.com", "accountStatus": "active", "staffNumber": "DEMO-MOD-4001", "assignedAreas": ["questions", "study_groups", "reports"], "canReviewReports": true, "canModerateContent": true, "canManageRoles": false, "bio": "Reviews reported academic discussions."
+    },
+    {
+      "id": "usr_013", "clerkUserId": null, "role": "moderator", "firstName": "Palesa", "lastName": "Sithole", "email": "palesa.sithole@example.com", "accountStatus": "active", "staffNumber": "DEMO-MOD-4002", "assignedAreas": ["resources", "notices", "reports"], "canReviewReports": true, "canModerateContent": true, "canManageRoles": false, "bio": "Helps maintain community guidelines."
+    },
+    {
+      "id": "usr_014", "clerkUserId": null, "role": "admin", "firstName": "Tumi", "lastName": "Mahlangu", "email": "tumi.mahlangu@example.com", "accountStatus": "active", "staffNumber": "DEMO-ADM-5001", "canReviewReports": true, "canModerateContent": true, "canManageRoles": true, "canManageUsers": true, "bio": "Platform administrator responsible for user and access management."
+    },
+    {
+      "id": "usr_015", "clerkUserId": null, "role": "admin", "firstName": "Sizwe", "lastName": "van der Merwe", "email": "sizwe.vandermerwe@example.com", "accountStatus": "active", "staffNumber": "DEMO-ADM-5002", "canReviewReports": true, "canModerateContent": true, "canManageRoles": true, "canManageUsers": true, "bio": "Supports platform operations and moderation oversight."
+    }
+  ]
+}
